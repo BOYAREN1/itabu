@@ -1,0 +1,161 @@
+/* pages/Spec.css */
+.spec {
+    min-height: 100vh;
+    background: var(--dark-bg);
+    padding-bottom: 60px;
+}
+
+.spec .hero {
+    background: var(--dark-surface);
+    padding: 60px 0;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 50px;
+}
+
+.disclamer-h {
+    font-size: 2.2rem;
+    color: var(--accent);
+    margin-bottom: 20px;
+    text-align: center;
+    font-weight: 600;
+    background: var(--gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.disclamer-p {
+    font-size: 1.1rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+    text-align: center;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.tiles-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+    gap: 30px;
+}
+
+.spec .tile {
+    background: var(--dark-surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 35px 30px;
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    opacity: 0;
+    transform: translateY(30px);
+    animation: tileAppear 0.6s ease forwards;
+}
+
+.spec .tile:nth-child(1) { animation-delay: 0.1s; }
+.spec .tile:nth-child(2) { animation-delay: 0.2s; }
+.spec .tile:nth-child(3) { animation-delay: 0.3s; }
+.spec .tile:nth-child(4) { animation-delay: 0.4s; }
+.spec .tile:nth-child(5) { animation-delay: 0.5s; }
+.spec .tile:nth-child(6) { animation-delay: 0.6s; }
+
+@keyframes tileAppear {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.spec .tile::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: var(--gradient);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.4s ease;
+}
+
+.spec .tile:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4), 0 0 0 1px rgba(0, 212, 255, 0.1);
+    border-color: rgba(0, 212, 255, 0.3);
+}
+
+.spec .tile:hover::before {
+    transform: scaleX(1);
+}
+
+.spec .tile h3 {
+    font-size: 1.4rem;
+    color: var(--text-primary);
+    margin-bottom: 15px;
+    font-weight: 600;
+    line-height: 1.3;
+    position: relative;
+    z-index: 2;
+}
+
+.spec .tile p {
+    color: var(--text-secondary);
+    line-height: 1.6;
+    margin-bottom: 25px;
+    flex-grow: 1;
+    font-size: 0.95rem;
+}
+
+.spec .tile-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 24px;
+    background: var(--gradient);
+    color: var(--dark-bg);
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    align-self: flex-start;
+    font-size: 0.9rem;
+}
+
+.spec .tile-link:hover {
+    transform: translateX(4px);
+    box-shadow: 0 4px 15px rgba(0, 212, 255, 0.3);
+}
+
+@media (max-width: 768px) {
+    .spec .hero {
+        padding: 40px 0;
+        margin-bottom: 40px;
+    }
+    
+    .disclamer-h {
+        font-size: 1.8rem;
+        padding: 0 20px;
+    }
+    
+    .disclamer-p {
+        font-size: 1rem;
+        padding: 0 20px;
+    }
+    
+    .tiles-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 0 15px;
+    }
+    
+    .spec .tile {
+        padding: 25px 20px;
+    }
+}

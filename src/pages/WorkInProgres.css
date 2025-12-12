@@ -1,0 +1,71 @@
+/* components/UnderDevelopment.css */
+.under-development {
+  width: 100%;
+  background: var(--dark-bg);
+  padding: 30px 20px;
+}
+
+.development-container {
+  max-width: 100%;
+  background: var(--dark-surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 30px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.development-container::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--gradient);
+}
+
+.development-icon {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.development-title {
+  font-size: 1.5rem;
+  color: var(--text-primary);
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.development-text {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+  margin: 0;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .under-development {
+    padding: 20px 15px;
+  }
+  
+  .development-container {
+    padding: 25px 20px;
+  }
+  
+  .development-title {
+    font-size: 1.3rem;
+  }
+  
+  .development-text {
+    font-size: 0.95rem;
+  }
+  
+  .development-icon {
+    font-size: 1.8rem;
+  }
+}

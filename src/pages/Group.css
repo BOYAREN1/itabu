@@ -1,0 +1,305 @@
+/* pages/Group.css */
+.group-detail {
+    min-height: 100vh;
+    background: var(--dark-bg);
+    padding: 40px 0;
+}
+
+.group-title {
+    font-size: 2.5rem;
+    color: var(--accent);
+    margin-bottom: 20px;
+    text-align: center;
+    font-weight: 600;
+}
+
+.group-description {
+    font-size: 1.2rem;
+    color: var(--text-secondary);
+    text-align: center;
+    margin-bottom: 40px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.6;
+}
+
+.group-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.directions-section {
+    background: var(--dark-surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 30px;
+    margin-bottom: 30px;
+}
+
+.directions-section h2 {
+    color: var(--text-primary);
+    margin-bottom: 30px;
+    font-size: 1.8rem;
+    font-weight: 600;
+    text-align: center;
+    border-bottom: 2px solid var(--accent);
+    padding-bottom: 15px;
+}
+
+.direction-card {
+    background: var(--dark-card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 30px;
+    margin-bottom: 30px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.direction-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.direction-card h3 {
+    color: var(--accent);
+    margin-bottom: 15px;
+    font-size: 1.4rem;
+    font-weight: 600;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 10px;
+}
+
+.direction-card > p {
+    color: var(--text-secondary);
+    margin-bottom: 25px;
+    line-height: 1.6;
+    font-size: 1.1rem;
+}
+
+/* Паспорт направления */
+.passport-info {
+    background: rgba(52, 152, 219, 0.1);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 20px;
+    margin: 20px 0;
+    border-left: 4px solid var(--accent);
+}
+
+.passport-info p {
+    color: var(--text-secondary);
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+.passport-info strong {
+    color: var(--text-primary);
+}
+
+.passport-info ul {
+    color: var(--text-secondary);
+    margin: 10px 0 10px 20px;
+}
+
+.passport-info li {
+    margin-bottom: 5px;
+    line-height: 1.5;
+}
+
+/* Блоки информации */
+.education-info,
+.career-info,
+.employers-info,
+.prospects-info {
+    margin: 25px 0;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 8px;
+    border-left: 3px solid var(--accent);
+}
+
+.education-info h4,
+.career-info h4,
+.employers-info h4,
+.prospects-info h4 {
+    color: var(--text-primary);
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+/* Языки программирования */
+.programming-languages {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+.language-tag {
+    background: linear-gradient(135deg, var(--accent), #2980b9);
+    color: white;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: transform 0.2s ease;
+}
+
+.language-tag:hover {
+    transform: scale(1.05);
+}
+
+/* Списки */
+.education-info ul,
+.career-info ul,
+.employers-info ul {
+    color: var(--text-secondary);
+    margin-left: 20px;
+}
+
+.education-info li,
+.career-info li,
+.employers-info li {
+    margin-bottom: 8px;
+    line-height: 1.5;
+    position: relative;
+}
+
+.education-info li::before,
+.career-info li::before,
+.employers-info li::before {
+    content: "•";
+    color: var(--accent);
+    font-weight: bold;
+    display: inline-block;
+    width: 1em;
+    margin-left: -1em;
+}
+
+/* Перспективы */
+.prospects-info p {
+    color: var(--text-secondary);
+    line-height: 1.6;
+    font-size: 1.1rem;
+    text-align: justify;
+}
+
+/* Состояния загрузки и ошибки */
+.loading {
+    text-align: center;
+    padding: 80px 20px;
+    color: var(--text-secondary);
+    font-size: 1.3rem;
+}
+
+.error {
+    text-align: center;
+    padding: 80px 20px;
+    color: #e74c3c;
+    font-size: 1.3rem;
+    background: rgba(231, 76, 60, 0.1);
+    border-radius: 12px;
+    margin: 20px;
+    border: 1px solid rgba(231, 76, 60, 0.3);
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .group-detail {
+        padding: 20px 0;
+    }
+    
+    .group-title {
+        font-size: 2rem;
+        padding: 0 15px;
+    }
+    
+    .group-description {
+        font-size: 1.1rem;
+        padding: 0 15px;
+    }
+    
+    .group-content {
+        padding: 0 15px;
+    }
+    
+    .directions-section {
+        padding: 20px;
+    }
+    
+    .directions-section h2 {
+        font-size: 1.5rem;
+    }
+    
+    .direction-card {
+        padding: 20px;
+        margin-bottom: 20px;
+    }
+    
+    .direction-card h3 {
+        font-size: 1.2rem;
+    }
+    
+    .passport-info,
+    .education-info,
+    .career-info,
+    .employers-info,
+    .prospects-info {
+        padding: 15px;
+        margin: 15px 0;
+    }
+    
+    .programming-languages {
+        justify-content: center;
+    }
+    
+    .language-tag {
+        font-size: 0.8rem;
+        padding: 5px 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .group-title {
+        font-size: 1.7rem;
+    }
+    
+    .direction-card {
+        padding: 15px;
+    }
+    
+    .passport-info ul {
+        margin-left: 15px;
+    }
+    
+    .education-info ul,
+    .career-info ul,
+    .employers-info ul {
+        margin-left: 15px;
+    }
+}
+
+/* Анимации */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.direction-card {
+    animation: fadeIn 0.5s ease-out;
+}
+
+.direction-card:nth-child(1) { animation-delay: 0.1s; }
+.direction-card:nth-child(2) { animation-delay: 0.2s; }
+.direction-card:nth-child(3) { animation-delay: 0.3s; }
+.direction-card:nth-child(4) { animation-delay: 0.4s; }
