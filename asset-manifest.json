@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/itabu/static/css/main.d30265a0.css",
+    "main.js": "/itabu/static/js/main.a3305d20.js",
+    "static/js/453.be096e10.chunk.js": "/itabu/static/js/453.be096e10.chunk.js",
+    "static/media/loading.gif": "/itabu/static/media/loading.afbd63856695c9dc1aa6.gif",
+    "index.html": "/itabu/index.html",
+    "main.d30265a0.css.map": "/itabu/static/css/main.d30265a0.css.map",
+    "main.a3305d20.js.map": "/itabu/static/js/main.a3305d20.js.map",
+    "453.be096e10.chunk.js.map": "/itabu/static/js/453.be096e10.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d30265a0.css",
+    "static/js/main.a3305d20.js"
+  ]
+}
